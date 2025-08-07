@@ -1,0 +1,29 @@
+{
+  "datasets": [
+    {
+      "name": "84390906",
+      "displayName": "Untitled dataset",
+      "queryLines": [
+        "SELECT DISTINCT\r\n",
+        "  CONCAT(\r\n",
+        "    INITCAP(TO_CHAR(TO_DATE(month, 'MM'), 'Month')), \r\n",
+        "    ' ', year\r\n",
+        "  ) AS mois\r\n",
+        "FROM bi.default.v_ca_mensuel\r\n",
+        "ORDER BY year, month;\r\n"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "e1cf7f96",
+      "displayName": "Untitled page",
+      "pageType": "PAGE_TYPE_CANVAS"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    }
+  }
+}
